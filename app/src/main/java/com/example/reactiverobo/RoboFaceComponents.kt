@@ -150,4 +150,19 @@ fun RoboMouth(metrics: AudioMetrics, pulse: Float) {
                             colors = listOf(
                                 when (metrics.emotion) {
                                     RoboEmotion.LISTENING -> Color(0xFF76FF03)
-                                
+                                    RoboEmotion.SURPRISED -> Color(0xFFFF3D00)
+                                    else -> Color(0xFF00E5FF)
+                                },
+                                when (metrics.emotion) {
+                                    RoboEmotion.LISTENING -> Color(0xFF33691E)
+                                    RoboEmotion.SURPRISED -> Color(0xFFBF360C)
+                                    else -> Color(0xFF00B8D4)
+                                }
+                            )
+                        ),
+                        shape = androidx.compose.foundation.shape.RoundedCornerShape(4.dp)
+                    )
+            )
+        }
+    }
+}

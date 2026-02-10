@@ -134,6 +134,7 @@ fun DebugOverlay(metrics: AudioMetrics) {
         horizontalAlignment = Alignment.End
     ) {
         Text("Amp: ${"%.2f".format(metrics.amplitude)}", color = Color.Gray)
+        Text("Type: ${metrics.soundType.name}", color = Color.Gray)
         Text("Emotion: ${metrics.emotion.name}", color = Color.Gray)
         Text("User: ${if (metrics.isUserPresent) "Present" else "Away"}", color = Color.Gray)
     }
