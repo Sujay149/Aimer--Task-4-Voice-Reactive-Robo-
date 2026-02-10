@@ -1,0 +1,59 @@
+com.example.reactiverobo.app-animation-core-release-0 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\04f42c434a6adf488c46b592f77e4279\transformed\animation-core-release\res
+com.example.reactiverobo.app-ui-release-1 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\11ccbb10f511d5d98bcba57953559311\transformed\ui-release\res
+com.example.reactiverobo.app-lifecycle-process-2.7.0-2 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\15a13786ce6855ba59dcfac9d64a9e90\transformed\lifecycle-process-2.7.0\res
+com.example.reactiverobo.app-appcompat-resources-1.6.1-3 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\166b683a465cae320bc797b115e023e6\transformed\appcompat-resources-1.6.1\res
+com.example.reactiverobo.app-core-runtime-2.2.0-4 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\16b93a88ffa04b14767f60276ffd5092\transformed\core-runtime-2.2.0\res
+com.example.reactiverobo.app-camera-camera2-1.3.1-5 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\1c00feaad50cf6d47a6d4be0b2479505\transformed\camera-camera2-1.3.1\res
+com.example.reactiverobo.app-play-services-basement-18.1.0-6 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\1eb76504dd5f6f824d4f069d2f3912c3\transformed\play-services-basement-18.1.0\res
+com.example.reactiverobo.app-lifecycle-livedata-2.7.0-7 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\2c943bfb4185384faa91e0de8854c04d\transformed\lifecycle-livedata-2.7.0\res
+com.example.reactiverobo.app-animation-release-8 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\2dc7f0846e9f22ebef50cccb332119b2\transformed\animation-release\res
+com.example.reactiverobo.app-material-release-9 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\395cfa27cedf2e592a42e12027cebd25\transformed\material-release\res
+com.example.reactiverobo.app-core-ktx-1.12.0-10 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\3c3084a8c3ad7d575364ccbd695b761c\transformed\core-ktx-1.12.0\res
+com.example.reactiverobo.app-runtime-saveable-release-11 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\3f8148460099c5a92c10f4924b0fe3a7\transformed\runtime-saveable-release\res
+com.example.reactiverobo.app-runtime-release-12 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\47c0055c8578aac3eadc4f820878c51d\transformed\runtime-release\res
+com.example.reactiverobo.app-material-icons-core-release-13 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\53aca84a4447e52ff388b65a7c31dc8c\transformed\material-icons-core-release\res
+com.example.reactiverobo.app-emoji2-views-helper-1.4.0-14 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\580865cce45b61be8cfab6ea8896fa77\transformed\emoji2-views-helper-1.4.0\res
+com.example.reactiverobo.app-camera-view-1.3.1-15 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\5af96f482f9ce42686fd90fa88568fcd\transformed\camera-view-1.3.1\res
+com.example.reactiverobo.app-lifecycle-livedata-core-ktx-2.7.0-16 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\5b50f920ee12c466dcac70186ae97fb4\transformed\lifecycle-livedata-core-ktx-2.7.0\res
+com.example.reactiverobo.app-ui-util-release-17 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\5e5169a93d239bad7b9a92b57a21a648\transformed\ui-util-release\res
+com.example.reactiverobo.app-core-1.12.0-18 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\5f2aa0165b2ab0df5ca7c40d78259b54\transformed\core-1.12.0\res
+com.example.reactiverobo.app-ui-tooling-data-release-19 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\61890e2fcd550a6828baf501d1b9e1c5\transformed\ui-tooling-data-release\res
+com.example.reactiverobo.app-camera-video-1.3.1-20 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\628f1b88921607b73d7205df9ac99095\transformed\camera-video-1.3.1\res
+com.example.reactiverobo.app-activity-compose-1.8.2-21 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\6c2305f98fbb082ac6f8e65aa9d1e4de\transformed\activity-compose-1.8.2\res
+com.example.reactiverobo.app-savedstate-1.2.1-22 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\6f501a41bb3f9bdeafb1897303ed0697\transformed\savedstate-1.2.1\res
+com.example.reactiverobo.app-activity-1.8.2-23 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\75cf39c782dc24e485420bb12c191a37\transformed\activity-1.8.2\res
+com.example.reactiverobo.app-camera-lifecycle-1.3.1-24 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\7f1061c728dffdd261deb2fde21cf612\transformed\camera-lifecycle-1.3.1\res
+com.example.reactiverobo.app-lifecycle-viewmodel-ktx-2.7.0-25 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\804bdd94085568966f6a804ad0321dcb\transformed\lifecycle-viewmodel-ktx-2.7.0\res
+com.example.reactiverobo.app-foundation-release-26 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\84a024efb0b2b4a51e26e7930e400e5d\transformed\foundation-release\res
+com.example.reactiverobo.app-ui-text-release-27 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\8959ff7c438e024727b04749e3cbb82e\transformed\ui-text-release\res
+com.example.reactiverobo.app-material-ripple-release-28 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\8b6da287a9a95f9fbd9226f22c42f097\transformed\material-ripple-release\res
+com.example.reactiverobo.app-appcompat-1.6.1-29 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\8b78596945d728fec3f37b885aeefec1\transformed\appcompat-1.6.1\res
+com.example.reactiverobo.app-emoji2-1.4.0-30 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\8ef98d157aaa9131b4cb83c0ca5cb499\transformed\emoji2-1.4.0\res
+com.example.reactiverobo.app-lifecycle-viewmodel-savedstate-2.7.0-31 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\8f5192872ad77b795f874b7e28afb55e\transformed\lifecycle-viewmodel-savedstate-2.7.0\res
+com.example.reactiverobo.app-ui-geometry-release-32 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\9582a9147bef66a49c0056ebf87a6077\transformed\ui-geometry-release\res
+com.example.reactiverobo.app-lifecycle-runtime-2.7.0-33 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\9a5f068c309bb3a3b685473d193c13ca\transformed\lifecycle-runtime-2.7.0\res
+com.example.reactiverobo.app-lifecycle-runtime-ktx-2.7.0-34 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\9ee5db10934f406d9e365bc5c82aeb1b\transformed\lifecycle-runtime-ktx-2.7.0\res
+com.example.reactiverobo.app-profileinstaller-1.3.0-35 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\a517b0cb44e5e188741e5da7e6ff9be9\transformed\profileinstaller-1.3.0\res
+com.example.reactiverobo.app-lifecycle-viewmodel-2.7.0-36 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\aaca6ee1a4b2c23e100683a269b5d771\transformed\lifecycle-viewmodel-2.7.0\res
+com.example.reactiverobo.app-activity-ktx-1.8.2-37 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\afa0cd8834872e773022d961d46770b7\transformed\activity-ktx-1.8.2\res
+com.example.reactiverobo.app-ui-graphics-release-38 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\b9441c56e6977e1c6da011b2fac01e81\transformed\ui-graphics-release\res
+com.example.reactiverobo.app-ui-unit-release-39 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\c17a8ae1b6c539e3fa4e5b9b571e443d\transformed\ui-unit-release\res
+com.example.reactiverobo.app-fragment-1.3.6-40 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\c24640ff8ba27e0c11015f1b620ed12d\transformed\fragment-1.3.6\res
+com.example.reactiverobo.app-startup-runtime-1.1.1-41 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\c5b35445bb25f9a6df73903cf1b5b745\transformed\startup-runtime-1.1.1\res
+com.example.reactiverobo.app-camera-core-1.3.1-42 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\c61847da31322b6a9cb0e1694ed00ab5\transformed\camera-core-1.3.1\res
+com.example.reactiverobo.app-material3-1.1.2-43 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\cc6e926e3b22e679e76bd972128425ba\transformed\material3-1.1.2\res
+com.example.reactiverobo.app-ui-tooling-release-44 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\cf9cb5a6c331d3c935d994eecffe14e4\transformed\ui-tooling-release\res
+com.example.reactiverobo.app-savedstate-ktx-1.2.1-45 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\d21996c366fb797d1f0bb1fc5f11b126\transformed\savedstate-ktx-1.2.1\res
+com.example.reactiverobo.app-lifecycle-livedata-core-2.7.0-46 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\d97b117feb32c715d04fa8b34d4912fa\transformed\lifecycle-livedata-core-2.7.0\res
+com.example.reactiverobo.app-foundation-layout-release-47 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\d9a21f644d6d154b368d576b3902dcf6\transformed\foundation-layout-release\res
+com.example.reactiverobo.app-play-services-base-18.1.0-48 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\e8e172e03380feb600a6630f81668a6f\transformed\play-services-base-18.1.0\res
+com.example.reactiverobo.app-customview-poolingcontainer-1.0.0-49 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\eabb9f0dec24509852eea47f6b98dbe4\transformed\customview-poolingcontainer-1.0.0\res
+com.example.reactiverobo.app-ui-tooling-preview-release-50 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\ed9147b925e1198bfa20d5b21eef08db\transformed\ui-tooling-preview-release\res
+com.example.reactiverobo.app-ui-test-manifest-1.5.4-51 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\f3bc9d4a740e6e26dba635657bd4df9f\transformed\ui-test-manifest-1.5.4\res
+com.example.reactiverobo.app-annotation-experimental-1.3.1-52 C:\Users\sujay\.gradle\caches\9.0-milestone-1\transforms\f5bfe3478970ba2e4c8c79d965a40fe2\transformed\annotation-experimental-1.3.1\res
+com.example.reactiverobo.app-resValues-53 C:\Users\sujay\Desktop\Task 4 Voice-Reactive Robo (Audio → Visual)\app\build\generated\res\resValues\debug
+com.example.reactiverobo.app-packageDebugResources-54 C:\Users\sujay\Desktop\Task 4 Voice-Reactive Robo (Audio → Visual)\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.reactiverobo.app-packageDebugResources-55 C:\Users\sujay\Desktop\Task 4 Voice-Reactive Robo (Audio → Visual)\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.reactiverobo.app-merged_res-56 C:\Users\sujay\Desktop\Task 4 Voice-Reactive Robo (Audio → Visual)\app\build\intermediates\merged_res\debug
+com.example.reactiverobo.app-debug-57 C:\Users\sujay\Desktop\Task 4 Voice-Reactive Robo (Audio → Visual)\app\src\debug\res
+com.example.reactiverobo.app-main-58 C:\Users\sujay\Desktop\Task 4 Voice-Reactive Robo (Audio → Visual)\app\src\main\res
